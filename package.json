@@ -19,7 +19,7 @@
     "@noble/curves": "1.9.1",
     "cborg": "^5.1.11",
     "three": "^0.182.0",
-    "viem": "^2.56.1"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "esbuild": "^0.28.2",
